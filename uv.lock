@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32'",
@@ -12,10 +12,10 @@ resolution-markers = [
     "python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform == 'emscripten'",
     "python_full_version >= '3.12' and python_full_version < '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 
@@ -30,16 +30,16 @@ wheels = [
 
 [[package]]
 name = "anscombe-transform"
-version = "1.0.0"
+version = "1.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "scikit-learn" },
     { name = "zarr", version = "3.1.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "zarr", version = "3.4.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/26/0c/6b644a460c60cc8accf424bd8e70d7c5882cc64511c275e2aaca7b1b32c2/anscombe_transform-1.0.0.tar.gz", hash = "sha256:0624897aa2ab98b545181778de53936a6b7a60b111b3f1b945d39b27714c39b2", size = 19182252, upload-time = "2025-11-10T15:38:38.192Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/83/07/88690d04c614bf3f15c1193f95cd69fda68cb763679ab94a1ec4e4211240/anscombe_transform-1.0.1.tar.gz", hash = "sha256:f3136e1b5aa527749377b098d5b2b333af9dd33c65dc8739b389e66fddffcd79", size = 19184383, upload-time = "2026-12-01T00:43:32.455Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/10/e3e702702dde1f5a511a8df9b8beb8dbbd82b3ac4a9935effa4ce2182fe1/anscombe_transform-1.0.0-py3-none-any.whl", hash = "sha256:5eaf4c1bc15c2d62f2771aee2f20a0493059759f8794c6673c9c70c83207621a", size = 9908, upload-time = "2025-11-10T15:38:36.141Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/72/9781730731e809b0681c5aec402874d4615d018aa9591a39161a73e21bd0/anscombe_transform-1.0.1-py3-none-any.whl", hash = "sha256:55577383adb2bc633a0e986576c23c1ed31cf4fef7ef824d90fd2065b59a5b92", size = 10957, upload-time = "2026-12-01T00:43:30.915Z" },
 ]
 
 [[package]]
@@ -543,7 +543,7 @@ wheels = [
 
 [[package]]
 name = "datajoint"
-version = "2.3.6"
+version = "2.3.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "deepdiff" },
@@ -556,13 +556,13 @@ dependencies = [
     { name = "pandas" },
     { name = "pydantic-settings" },
     { name = "pydot" },
-    { name = "pymysql" },
+    { name = "pymysql", extra = ["rsa"] },
     { name = "pyparsing" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4c/d3/1845d5e87ef5455e818250d408d3550a68ffb007de509aee51fbf6331af9/datajoint-2.3.6.tar.gz", hash = "sha256:00f7f9a9db144d806c8fbf6021c6103111dc444be96aa7b29ed600f53de3eee7", size = 662601, upload-time = "2026-11-18T16:54:49.845Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/bb/9218908be90a826729e64465c90185b4043509caaa7d04a3ae6d33e59be6/datajoint-2.3.7.tar.gz", hash = "sha256:ee996b3ccffd7e7520350438213b391c71109e7dc0b3977b658642d0fe5f24e3", size = 786059, upload-time = "2026-12-04T16:18:50.404Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fc/b9/1656b0721d29acd105094193883b9e1d746ffa64dc4c59c55a866a018374/datajoint-2.3.6-py3-none-any.whl", hash = "sha256:112c89f23a71f0a36c608ac956fa57050db276abe7d28d820e26599fee0e0630", size = 286159, upload-time = "2026-11-18T16:54:48.377Z" },
+    { url = "https://files.pythonhosted.org/packages/d9/7d/a5524807def6a4aa4fd60eed1b9b77e362c91d1a88cc6e1265dce74f7dab/datajoint-2.3.7-py3-none-any.whl", hash = "sha256:781bf0020225cca4d2a653a4c595f52a0d6c200360f329a528795a31c7c88071", size = 321148, upload-time = "2026-12-04T16:18:49.084Z" },
 ]
 
 [[package]]
@@ -1123,10 +1123,10 @@ version = "3.6.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6a/51/63fe664f3908c97be9d2e4f1158eb633317598cfa6e1fc14af5383f17512/networkx-3.6.1.tar.gz", hash = "sha256:26b7c357accc0c8cde558ad486283728b65b6a95d85ee1cd66bafab4c8168509", size = 2517025, upload-time = "2025-12-08T17:02:39.908Z" }
@@ -1160,10 +1160,10 @@ version = "0.16.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -1243,10 +1243,10 @@ version = "2.4.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d0/ad/fed0499ce6a338d2a03ebae59cd15093910c8875328855781952abf6c2fe/numpy-2.4.6.tar.gz", hash = "sha256:f3a3570c4a2a16746ac2c31a7c7c7b0c186b95ce902e33db6f28094ed7387dda", size = 20735807, upload-time = "2026-05-18T23:37:14.07Z" }
@@ -2042,10 +2042,10 @@ version = "1.17.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -2504,10 +2504,10 @@ version = "3.1.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
